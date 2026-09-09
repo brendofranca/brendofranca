@@ -7,14 +7,14 @@ Building scalable and distributed systems — from modern microservices to legac
 - Previously: **Betsson Group** (real-time gaming transactions), **Farfetch** (order & shipping workflows), **Ambev Tech** (COBOL → C# ERP migration)
 - Interested in software architecture, engineering best practices, and system evolution
 
-### Stack
+#### Stack
 
 - **Languages & Frameworks** — C#, .NET (Core/Framework), EF Core, Dapper, gRPC, Protobuf, Web API, COBOL, VB6
 - **Data & Messaging** — Microsoft SQL Server, Redis, MongoDB, Apache Kafka
 - **Cloud & DevOps** — Azure, Kubernetes, Docker, Azure DevOps, GitLab, Git, CI/CD
 - **Practices** — Microservices, Domain-Driven Design (DDD), CQRS, Distributed Systems
 
-### Languages
+#### Languages
 
 Portuguese (native) · English (proficient)
 
