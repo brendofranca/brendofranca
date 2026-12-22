@@ -4,8 +4,8 @@ Building scalable distributed systems and global integrations — from modern mi
 
 - Based in Malta, originally from Brazil
 - 13+ years in IT
-- Currently at Koronet, building backend services and global system integrations for a floral-industry ERP
-- Previously: Betsson Group (real-time gaming transactions), Farfetch (order and shipping workflows), Ambev Tech (large-scale ERP modernization)
+- Currently at Koronet, building backend services and global system integrations for a floral-industry ERP, including AI agents for development, incident investigation, code review, and VB6 legacy migration
+- Previously: Betsson Group (real-time gaming transactions and REST-to-gRPC modernization), Farfetch (order and shipping workflows), Ambev Tech (large-scale ERP modernization)
 - Interested in software architecture, engineering best practices, and system evolution
 
 ## Stack
